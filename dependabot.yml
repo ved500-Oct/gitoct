@@ -1,0 +1,6 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "https://learn.microsoft.com/en-us/samples/azure/azure-quickstart-templates/aci-linuxcontainer-public-ip/"
+    schedule:
+      interval: "daily
