@@ -1,4 +1,4 @@
-version: 2
+version: 21
 updates:
   - package-ecosystem: "npm"
     directory: "https://learn.microsoft.com/en-us/samples/azure/azure-quickstart-templates/aci-linuxcontainer-public-ip/"
